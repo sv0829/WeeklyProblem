@@ -18,7 +18,7 @@ public class ArrayLabPractice {
         if (size <= 0) {
             System.err.println("Error: Size must be greater than 0");
             System.exit(0);
-        }
+        } 
 
         int[] numbers = new int[size];
 
